@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+*.pyc
+instagram_comments.json
+playwright/.local-browsers/

@@ -1,0 +1,5 @@
+selenium
+pandas
+vaderSentiment
+webdriver-manager
+undetected-chromedriver
